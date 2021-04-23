@@ -1,7 +1,7 @@
 Welcome to the springboot wiki!
 ### [目录1](https://github.com/keason10/springboot/wiki#-page3)
-### [目录2](https://github.com/keason10/springboot/wiki#-page2)
-### [目录3](https://github.com/keason10/springboot/wiki/Home/_edit#-page3)
+### [目录2](https://github.com/keason10/springboot/wiki#page2)
+### [目录3](https://github.com/keason10/springboot/wiki#page1)
 ## 11111* * 1. 
 # page1
 可以说日本的起源是源于中国。
